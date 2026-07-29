@@ -81,9 +81,8 @@ Sistema web para gerenciamento de contatos.
 
 ## 📫 Contato
 
--   GitHub: https://github.com/SEU_USUARIO
--   LinkedIn: https://linkedin.com/in/SEU_LINKEDIN
--   Email: SEU_EMAIL
+-   LinkedIn: [https://linkedin.com/in/SEU_LINKEDIN](https://www.linkedin.com/in/rodolfo-flegler-7378522b7/)
+-   Email: rodolfoflegler22@hotmail.com
 
 ------------------------------------------------------------------------
 
